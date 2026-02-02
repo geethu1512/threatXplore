@@ -1,0 +1,8 @@
+
+{
+  "name": "ThreatX: Real-Time Threat Detection",
+  "description": "A sophisticated AI-driven platform for detecting phishing websites and malicious emails with deep visual analytics and explainable AI insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
